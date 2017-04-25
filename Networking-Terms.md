@@ -15,6 +15,9 @@ _The network layer maps connectivity between hosts. A single chunk of network da
 
 **Layer 4: Transport**
 
+
 _The Data you care about flows on the transport layer. The 3 layers above are there to support the transport layer. A piece of transport layer data is a segment. The Three most important transport layer protocols are, Internet Control Message Protocol (ICMP), The Transmission control protocol (TCP), and the User Data gram Protocol (UDP)._ 
 
 
+* ICMP handles low level connectivity messages between hosts.
+* 
