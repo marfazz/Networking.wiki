@@ -8,3 +8,13 @@ _can be made up of coaxial cable, radio waves, and of course, Ethernet cables. T
 **Layer 2: The Data Link Layer**
 
 _The data link layers transforms the network's upper layers into signals transmitted over the wire._
+
+**Layer 3: Network**
+
+_The network layer maps connectivity between hosts. A single chunk of network data is called a packet._
+
+**Layer 4: Transport**
+
+_The Data you care about flows on the transport layer. The 3 layers above are there to support the transport layer. A piece of transport layer data is a segment. The Three most important transport layer protocols are, Internet Control Message Protocol (ICMP), The Transmission control protocol (TCP), and the User Data gram Protocol (UDP)._ 
+
+
