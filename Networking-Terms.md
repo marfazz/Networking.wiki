@@ -22,8 +22,7 @@ _ICMP handles low level connectivity messages between hosts. ICMP is where hosts
 _UDP and TCP carry application data between hosts. UDP offers the minimal services needed to transmit data over the network. UDP is meant for where reliability is handled by the application, instead of the network. TCP, or Transmission Control Protocol, includes, error checking, congestion control, and re-transmission of lost data, however, it lacks the flexibility and simplicity of UDP._
 
 
-
-**Network Layers and Trouble Shooting Tools**
-
-|Layer|  |Name|    |Suggested Tools|
- ----------------------------------
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
